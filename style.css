@@ -1,0 +1,268 @@
+:root {
+    --branco-principal: #ffffff;
+    --cinza-secundario: #c0c0c0;
+    --botao-azul: #ff7b00;
+    --botao-azul-efeito: #fc8107;
+    --cor-de-fundo: #00030c;
+    --font-principal: 'Inter', sans-serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--branco-principal);
+    font-family: var(--font-principal);
+    font-size: 16px;
+}
+
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 5em 10em;
+    gap: 2em;
+}
+
+
+.principal {
+    background-image: url("background-camisas.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.container_caixa {
+    max-width: 600px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2em;
+    border-radius: 10px;
+}
+
+
+.container_titulo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+.container_imagem {
+    margin: 2em 0;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+.container_botao {
+    background-color: var(--botao-azul);
+    color: #fff;
+    border-radius: 5px;
+    padding: 1em;
+    display: block;
+    text-decoration: none;
+    margin: 0.5em auto;
+    width: 80%;
+    max-width: 300px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+.container_botao:hover {
+    background-color: var(--botao-azul-efeito);
+    color: var(--cor-de-fundo);
+}
+
+
+.botao_secundario {
+    background-color: transparent;
+    border: 2px solid var(--branco-principal);
+}
+
+
+
+.container_aviso {
+    font-size: 12px;
+    color: var(--cinza-secundario);
+    margin-top: 1em;
+}
+
+
+
+.faixa-promocional {
+    width: 100%;
+    padding: 40px 0;
+    background: linear-gradient(135deg, #f904c8, #ff9440, #c0c0c0, #a0a0a0);
+    margin: 30px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.faixa-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.faixa-imagem {
+    flex: 0 0 auto;
+    transition: transform 0.3s ease;
+}
+
+
+.faixa-imagem:hover {
+    transform: translateY(-5px);
+}
+
+
+.imagem-lateral {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+}
+
+
+.imagem-lateral:hover {
+    transform: scale(1.1);
+}
+
+
+
+.descricao_titulo {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 1em;
+}
+
+
+.descricao_texto {
+    font-size: 18px;
+    color: var(--cinza-secundario);
+    margin-bottom: 2em;
+}
+
+
+
+img.fundo, img.caixa, img.loja {
+    width: 350px;
+    border-radius: 10px;
+}
+
+
+
+.dispositivos {
+    text-align: center;
+    padding: 4em 2em;
+}
+
+
+.dispositivos_titulos {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 2em;
+}
+
+
+.dispositivos_lista {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.lista_item {
+    font-size: 24px;
+    color: var(--branco-principal);
+    margin-top: 1em;
+}
+
+
+.img {
+    width: 120px;
+    height: auto;
+}
+
+
+.rodape {
+    text-align: center;
+    padding: 3em 2em;
+    background-color: #010b16;
+}
+
+
+.rodape_lista {
+    list-style: none;
+    margin-bottom: 1em;
+}
+
+
+.rodape_lista a {
+    color: var(--branco-principal);
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+
+.rodape_lista a:hover {
+    color: var(--botao-azul);
+}
+
+
+.rodape_texto {
+    font-size: 14px;
+    color: var(--cinza-secundario);
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 2em;
+        text-align: center;
+    }
+
+
+    .imagem-lateral {
+        width: 120px;
+        height: 120px;
+    }
+
+
+    .descricao_titulo {
+        font-size: 28px;
+    }
+
+
+    .descricao_texto {
+        font-size: 16px;
+    }
+}
